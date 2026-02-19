@@ -39,7 +39,7 @@
 
 # 📷 Preview do Dashboard
 
-<img width="1924" height="1082" alt="image" src="https://github.com/user-attachments/assets/fdde5dc3-62fb-4067-bf94-d9ac751e82c3" />
+<img width="1925" height="1081" alt="image" src="https://github.com/user-attachments/assets/aec73f9a-dfaf-4e95-9c3d-3f3396eebc11" />
 
 
 # 🚀 Objetivo Profissional
